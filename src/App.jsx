@@ -26,13 +26,16 @@ import DoubleCounter from './EXERCISES/Exercise-13/DoubleCounter';
 import MultiStepForm from './EXERCISES/Exercise-14/MultiStepForm';
 import Theme from './Theme';
 import Language from './EXERCISES/Exercise-15/Language';
-// import Product from './EXERCISES/Exercise-15/Product';
+import Product from './EXERCISES/Exercise-16/Product';
+
 import GitHub from './Lessons/Custom-Hook/GitHub';
 import TodoApp from './Lessons/TodoApp/TodoApp';
 
+
+import RecipeCollection from "./Lessons/Recipe/RecipeCollection";
 function App() {
   // 🎯 KALIYA HALKAN KA BEDDEL MAGACA CASHARKA AAD RABTO INAAD ARAGTO!
-  const [currentLesson, setCurrentLesson] = useState("Language");
+  const [currentLesson, setCurrentLesson] = useState("RecipeCollection");
 
   const renderLesson = () => {
     switch (currentLesson) {
@@ -85,14 +88,18 @@ function App() {
         return <MultiStepForm />;
       case "theme":
         return <Theme />;
-      // case "Product":
-      //   return <Product />;
+      case "Product":
+        return <Product />;
       case 'Language':
         return <Language />
       case "GitHub":
         return <GitHub />;
       case "TodoApp":
         return <TodoApp />;
+
+
+      case "RecipeCollection":
+        return <RecipeCollection />
 
       default:
         return <div>Dooro Cashar Sax Ah</div>;

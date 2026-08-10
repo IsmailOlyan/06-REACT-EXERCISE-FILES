@@ -1,22 +1,28 @@
-import React, { useContext } from 'react';
-import CartContext from './CartContext';
+import React, { useState } from 'react';
+import CartContext from './CartContext'; 
+import ProductItem from './ProductItem';
+import CartSummary from './CartSummary';
 
-function Product(
-    { itemId, itemName, price }
-        ) {
-    const {addCart} = useContext(CartContext);
+const Product = () => {
+  const [cartItems, setCartItems] = useState([]);
 
-    const handleAdd = () => {
-        addCart({ id: itemId, name: itemName, price });
-    };
+  const addToCart = (item) => { 
+    setCartItems([...cartItems, item]);
+  };
 
-    return (
-        <div>
-            <h2>Item Name: {itemName}</h2>
-            <p>Price: ${price}.</p>
-            <button onClick={handleAdd}>Add Cart</button>
-        </div>
-    );
+  const removeFromCart = (itemId) => {
+    setCartItems(cartItems.filter((item) => item.id !== itemId));
+  };
+
+  const value = { cartItems, addToCart, removeFromCart };
+
+  return (
+    <CartContext.Provider value={value}>
+      <ProductItem itemId={1} itemName="Airpods Pro" price={149.99} />
+      <ProductItem itemId={2} itemName="IPad Mini 4" price={499.99} />
+      <CartSummary />
+    </CartContext.Provider>
+  );
 }
 
 export default Product;
