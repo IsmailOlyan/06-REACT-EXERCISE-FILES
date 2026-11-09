@@ -28,10 +28,10 @@ import MultiStepForm from './EXERCISES/Exercise-14/MultiStepForm';
 
 import StudentDashboard from "./EXERCISES/Exercise-21/StudentDashboard";  
 import Language from './EXERCISES/Exercise-15/Language';
+import Product from './EXERCISES/Exercise-16/Product';
 import Form from './EXERCISES/Exercise-22/Form';
 import DeveloperForm from './EXERCISES/Exercise-23/DeveloperForm';
 import StudentRegistration from './EXERCISES/Exercise-24/StudentRegistration';
-// import Product from './EXERCISES/Exercise-15/Product';
 import GitHub from './Lessons/Custom-Hook/GitHub';
 import TodoApp from './Lessons/TodoApp/TodoApp';
 function App() {
@@ -89,8 +89,8 @@ function App() {
         return <MultiStepForm />;
       case "theme":
         return <Theme />;
-      // case "Product":
-      //   return <Product />;
+      case "Product":
+        return <Product />;
       case 'Language':
         return <Language />
       case "GitHub":
