@@ -31,6 +31,7 @@ import Language from "./EXERCISES/Exercise-15/Language";
 import Product from "./EXERCISES/Exercise-16/Product";
 import ContactForm from "./EXERCISES/Exercise-18/ContactForm";
 import ContactApp from "./EXERCISES/Exercise-18/ContactApp"
+import TodoListApp from "./EXERCISES/Exercise-19/TodoListApp";
 import Form from "./EXERCISES/Exercise-22/Form";
 import DeveloperForm from "./EXERCISES/Exercise-23/DeveloperForm";
 import StudentRegistration from "./EXERCISES/Exercise-24/StudentRegistration";
@@ -42,7 +43,7 @@ import RecipeCollection from "./Lessons/Recipe/RecipeCollection";
 
 function App() {
   // 🎯 KALIYA HALKAN KA BEDDEL MAGACA CASHARKA AAD RABTO INAAD ARAGTO!
-  const [currentLesson, setCurrentLesson] = useState("ContactApp");
+  const [currentLesson, setCurrentLesson] = useState("TodoListApp");
 
   const renderLesson = () => {
     switch (currentLesson) {
@@ -89,6 +90,8 @@ function App() {
         return <ShopingCart />;
       case "CounterWithReducer":
         return <CounterWithReducer />;
+      case "TodoListApp":
+        return <TodoListApp />
       case "Todos":
         return <Todos />;
       case "doubledounter":
