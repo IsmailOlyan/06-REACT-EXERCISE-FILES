@@ -9,7 +9,7 @@ export const TodoApp = () => {
 
   return (
     <TodoContext.Provider value={{ state, dispatch }}>
-      <h2>TodoApp with context and Reducer</h2>
+      {/* <h2>TodoApp with context and Reducer</h2> */}
 
       <TodoForm />
       <TodoList />

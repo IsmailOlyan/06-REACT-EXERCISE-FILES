@@ -20,10 +20,12 @@ export const TodoForm = () => {
 
     return (
         <>
-            <h2>Todo App</h2>
+            <div >
+                <h2>Todo App</h2>
             <input type="text" value={text} onChange={(e) => setText(e.target.value)} />
 
             <button onClick={handleAdd}>Add Todo</button>
+            </div>
            
         </>
     )
