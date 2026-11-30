@@ -30,6 +30,7 @@ import Theme from "./Theme";
 import Language from "./EXERCISES/Exercise-15/Language";
 import Product from "./EXERCISES/Exercise-16/Product";
 import ContactForm from "./EXERCISES/Exercise-17/ContactForm";
+import CounterReducer from "./EXERCISES/Exercise-18/CounterReducer"
 import Form from "./EXERCISES/Exercise-22/Form";
 import DeveloperForm from "./EXERCISES/Exercise-23/DeveloperForm";
 import StudentRegistration from "./EXERCISES/Exercise-24/StudentRegistration";
@@ -41,7 +42,7 @@ import RecipeCollection from "./Lessons/Recipe/RecipeCollection";
 
 function App() {
   // 🎯 KALIYA HALKAN KA BEDDEL MAGACA CASHARKA AAD RABTO INAAD ARAGTO!
-  const [currentLesson, setCurrentLesson] = useState("UserList");
+  const [currentLesson, setCurrentLesson] = useState("counterreducer");
 
   const renderLesson = () => {
     switch (currentLesson) {
@@ -108,6 +109,8 @@ function App() {
         return <StudentDashboard />;
       case "ContactForm":
         return <ContactForm />;
+      case "counterreducer":
+        return <CounterReducer />;
       case "RecipeCollection":
         return <RecipeCollection />;
       case "form":
